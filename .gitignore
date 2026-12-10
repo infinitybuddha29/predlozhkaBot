@@ -1,0 +1,8 @@
+.env
+.env.*
+.group-*.id
+.group-*.tmp
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
